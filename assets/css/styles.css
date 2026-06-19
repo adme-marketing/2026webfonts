@@ -146,23 +146,17 @@ button { cursor: none; font-family: inherit; border: none; background: none; }
 .loader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
 
 .loader-logo {
-  font-family: var(--font-main);
-  font-weight: 700;
-  font-size: clamp(2rem, 5vw, 4rem);
-  color: var(--dove);
-  letter-spacing: -0.03em;
   overflow: hidden;
 }
 
-.loader-logo span {
-  display: inline-block;
+.loader-logo img {
+  display: block;
+  height: clamp(2.5rem, 6vw, 5rem);
+  width: auto;
   animation: loaderReveal 0.8s var(--ease-out) forwards;
   opacity: 0;
   transform: translateY(100%);
 }
-
-.loader-logo span:nth-child(2) { animation-delay: 0.1s; }
-.loader-logo span:nth-child(3) { animation-delay: 0.2s; color: var(--sunny); }
 
 @keyframes loaderReveal {
   to { opacity: 1; transform: translateY(0); }
@@ -257,28 +251,17 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .nav-logo {
-  font-family: var(--font-main);
-  font-weight: 700;
-  font-size: 1.1rem;
-  letter-spacing: -0.02em;
-  color: var(--dove);
   display: flex;
   align-items: center;
-  gap: 2px;
-  transition: color 0.3s;
+  transition: opacity 0.3s;
 }
 
-.nav-logo .logo-ad { color: var(--dove); }
-.nav-logo .logo-me { color: var(--sunny); }
-.nav-logo .logo-marketing {
-  font-weight: 400;
-  font-size: 0.75rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  margin-left: 8px;
-  color: rgba(240,237,240,0.6);
-  align-self: flex-end;
-  margin-bottom: 1px;
+.nav-logo:hover { opacity: 0.85; }
+
+.nav-logo-img {
+  display: block;
+  height: 34px;
+  width: auto;
 }
 
 .nav-links {
@@ -1161,14 +1144,14 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .footer-brand-name {
-  font-size: 1.4rem;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  color: var(--dove);
   margin-bottom: 16px;
 }
 
-.footer-brand-name .logo-me { color: var(--sunny); }
+.footer-logo-img {
+  display: block;
+  height: 40px;
+  width: auto;
+}
 
 .footer-brand-tagline {
   font-family: var(--font-accent);
