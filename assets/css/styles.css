@@ -820,6 +820,110 @@ h1, h2, h3, h4, h5, h6 {
   .lifestyle-feature-text .section-eyebrow { justify-content: flex-start; }
 }
 
+/* ─── CONTACT FEATURE SHOWCASE ───────────────────────────── */
+.contact-feature-showcase {
+  padding: clamp(80px, 12vw, 140px) 0;
+  background: var(--bitchy);
+}
+
+.contact-feature {
+  position: relative;
+  aspect-ratio: 3/2;
+  max-width: 880px;
+  margin: 0 auto;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.contact-feature img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 35% 35%;
+}
+
+.contact-feature::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, rgba(58,30,31,0) 35%, rgba(58,30,31,0.7) 100%);
+  pointer-events: none;
+}
+
+.contact-feature-text {
+  position: absolute;
+  top: 50%;
+  right: clamp(28px, 5vw, 56px);
+  transform: translateY(-50%);
+  max-width: 380px;
+  text-align: right;
+}
+
+.contact-feature-text .section-eyebrow { color: var(--sunny); justify-content: flex-end; }
+
+@media (max-width: 600px) {
+  .contact-feature { aspect-ratio: 4/5; }
+  .contact-feature img { object-position: 80% 50%; }
+  .contact-feature-text {
+    top: clamp(20px, 5vw, 32px);
+    right: clamp(16px, 4vw, 24px);
+    transform: none;
+    max-width: 190px;
+    text-align: right;
+  }
+  .contact-feature-text .section-eyebrow { justify-content: flex-end; }
+}
+
+/* ─── LAUNCH FEATURE SHOWCASE ────────────────────────────── */
+.launch-feature-showcase {
+  padding: clamp(80px, 12vw, 140px) 0;
+  background: var(--bitchy);
+}
+
+.launch-feature {
+  position: relative;
+  aspect-ratio: 3/2;
+  max-width: 880px;
+  margin: 0 auto;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.launch-feature img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 55% 30%;
+}
+
+.launch-feature::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(225deg, rgba(58,30,31,0.78) 0%, rgba(58,30,31,0) 45%);
+  pointer-events: none;
+}
+
+.launch-feature-text {
+  position: absolute;
+  top: clamp(28px, 5vw, 48px);
+  right: clamp(28px, 5vw, 56px);
+  max-width: 340px;
+  text-align: right;
+}
+
+.launch-feature-text .section-eyebrow { color: var(--sunny); justify-content: flex-end; }
+
+@media (max-width: 600px) {
+  .launch-feature { aspect-ratio: 4/5; }
+  .launch-feature img { object-position: 65% 15%; }
+  .launch-feature-text {
+    top: clamp(20px, 5vw, 32px);
+    right: clamp(20px, 5vw, 32px);
+    max-width: 200px;
+  }
+}
+
 /* ─── SERVICES ───────────────────────────────────────────── */
 .services {
   padding: clamp(80px, 12vw, 160px) 0;
