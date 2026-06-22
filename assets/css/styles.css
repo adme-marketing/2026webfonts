@@ -787,20 +787,37 @@ h1, h2, h3, h4, h5, h6 {
   object-position: 50% 25%;
 }
 
-.lifestyle-feature-text {
+.lifestyle-feature::after {
+  content: "";
   position: absolute;
-  top: clamp(28px, 5vw, 56px);
-  left: clamp(28px, 5vw, 56px);
-  max-width: 380px;
-  text-align: left;
+  inset: 0;
+  background: linear-gradient(100deg, rgba(58,30,31,0) 35%, rgba(58,30,31,0.7) 100%);
+  pointer-events: none;
 }
 
-.lifestyle-feature-text .section-eyebrow { color: var(--sunny); }
+.lifestyle-feature-text {
+  position: absolute;
+  top: 50%;
+  right: clamp(28px, 5vw, 56px);
+  transform: translateY(-50%);
+  max-width: 380px;
+  text-align: right;
+}
+
+.lifestyle-feature-text .section-eyebrow { color: var(--sunny); justify-content: flex-end; }
 
 @media (max-width: 600px) {
   .lifestyle-feature { aspect-ratio: 4/5; }
   .lifestyle-feature img { object-position: 50% 10%; }
-  .lifestyle-feature-text { max-width: 220px; }
+  .lifestyle-feature-text {
+    top: clamp(20px, 5vw, 32px);
+    right: auto;
+    left: clamp(20px, 5vw, 32px);
+    transform: none;
+    max-width: 220px;
+    text-align: left;
+  }
+  .lifestyle-feature-text .section-eyebrow { justify-content: flex-start; }
 }
 
 /* ─── SERVICES ───────────────────────────────────────────── */
