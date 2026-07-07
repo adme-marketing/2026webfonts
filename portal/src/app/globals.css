@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Helvetica Neue';
+  src: url('/fonts/Helvetica-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Helvetica Neue';
+  src: url('/fonts/Helvetica.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Helvetica Neue';
+  src: url('/fonts/Helvetica-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  /* Chart chrome + validated categorical slots (see dataviz palette) */
+  --surface-1: #fcfcfb;
+  --page-plane: #f9f9f7;
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #898781;
+  --gridline: #e1e0d9;
+  --delta-good: #006300;
+  --series-1: #2a78d6; /* blue    — Meta */
+  --series-2: #1baf7a; /* aqua    — Google */
+  --series-5: #4a3aa7; /* violet  — TikTok */
+  --series-6: #e34948; /* red     — Pinterest */
+  --series-8: #eb6834; /* orange  — Takealot */
+  --series-7: #e87ba4; /* magenta — Other */
+  --status-critical: #d03b3b;
+}
+
+body {
+  background: var(--page-plane);
+  color: var(--text-primary);
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
